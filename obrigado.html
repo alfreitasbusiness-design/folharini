@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="Sua compra foi confirmada! Fale com a equipe da Folharini Deluxe pelo WhatsApp para organizar seu atendimento." />
+    <link rel="icon" href="data:," />
+    <title>Folharini Deluxe — Compra Confirmada</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Marcellus&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ivory: #f6f0e7;
+        --card: #fffdf9;
+        --sand: #f4efe6;
+        --gold: #b08d57;
+        --gold-soft: #cbb28a;
+        --brown: #2b2119;
+        --brown-soft: #6f6257;
+        --green: #1f9d5c;
+        --green-dark: #177a45;
+        --line: #d8c3a3;
+      }
+
+      * { box-sizing: border-box; }
+
+      html { -webkit-text-size-adjust: 100%; }
+
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: var(--brown);
+        background:
+          radial-gradient(120% 70% at 50% -10%, #fffaf1 0%, rgba(255, 250, 241, 0) 55%),
+          linear-gradient(180deg, #faf5ec 0%, var(--ivory) 55%, #efe6d8 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding:
+          clamp(14px, 4vw, 40px)
+          clamp(12px, 4vw, 32px)
+          max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px), clamp(14px, 4vw, 40px));
+      }
+
+      .card {
+        width: 100%;
+        max-width: 560px;
+        background: var(--card);
+        border: 1px solid rgba(176, 141, 87, 0.35);
+        border-radius: 30px;
+        box-shadow:
+          0 30px 70px -30px rgba(74, 54, 32, 0.35),
+          0 6px 22px -10px rgba(74, 54, 32, 0.18);
+        padding: clamp(30px, 7vw, 48px) clamp(22px, 6.5vw, 46px) clamp(26px, 6vw, 38px);
+        text-align: center;
+        animation: rise 0.7s cubic-bezier(0.22, 0.8, 0.3, 1) both;
+      }
+
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(14px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      .brand {
+        font-family: "Marcellus", Georgia, serif;
+        font-size: clamp(1.55rem, 6.4vw, 2.05rem);
+        letter-spacing: 0.14em;
+        text-indent: 0.14em;
+        line-height: 1.15;
+        color: var(--gold);
+        margin: 0;
+        font-weight: 400;
+      }
+
+      .brand-sub {
+        margin: 8px 0 0;
+        font-size: clamp(0.78rem, 3.2vw, 0.9rem);
+        font-weight: 600;
+        letter-spacing: 0.42em;
+        text-indent: 0.42em;
+        color: var(--brown-soft);
+      }
+
+      .rule {
+        border: 0;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, var(--line) 18%, var(--gold-soft) 50%, var(--line) 82%, transparent);
+        margin: clamp(22px, 5.5vw, 30px) 0;
+      }
+
+      .check {
+        width: 58px;
+        height: 58px;
+        margin: 2px auto 20px;
+        display: grid;
+        place-items: center;
+        animation: pop 0.6s 0.15s cubic-bezier(0.34, 1.4, 0.5, 1) both;
+      }
+
+      @keyframes pop {
+        from { opacity: 0; transform: scale(0.7); }
+        to { opacity: 1; transform: scale(1); }
+      }
+
+      .check svg { width: 100%; height: 100%; display: block; }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(1.65rem, 6.8vw, 2.15rem);
+        line-height: 1.18;
+        font-weight: 800;
+        letter-spacing: -0.015em;
+        color: var(--brown);
+        text-wrap: balance;
+      }
+
+      .lead {
+        margin: 16px auto 0;
+        max-width: 42ch;
+        font-size: clamp(1.06rem, 4.4vw, 1.22rem);
+        line-height: 1.55;
+        font-weight: 500;
+        color: #453a30;
+        text-wrap: balance;
+      }
+
+      .next { text-align: left; }
+
+      .next h2 {
+        margin: 0 0 16px;
+        font-size: clamp(1.3rem, 5.4vw, 1.55rem);
+        line-height: 1.25;
+        font-weight: 800;
+        letter-spacing: -0.01em;
+      }
+
+      .next p {
+        margin: 0 0 16px;
+        font-size: clamp(1.05rem, 4.4vw, 1.18rem);
+        line-height: 1.58;
+        font-weight: 500;
+        color: #453a30;
+      }
+
+      .next p:last-child { margin-bottom: 0; }
+
+      .cta-box {
+        margin-top: clamp(24px, 6vw, 32px);
+        background: var(--sand);
+        border: 1px solid rgba(176, 141, 87, 0.18);
+        border-radius: 22px;
+        padding: clamp(26px, 6vw, 34px) clamp(18px, 5vw, 30px) clamp(20px, 5vw, 26px);
+      }
+
+      .cta-box h2 {
+        margin: 0;
+        font-size: clamp(1.45rem, 6vw, 1.8rem);
+        line-height: 1.25;
+        font-weight: 800;
+        letter-spacing: -0.015em;
+        text-wrap: balance;
+      }
+
+      .cta-box p {
+        margin: 14px auto 22px;
+        max-width: 38ch;
+        font-size: clamp(1.02rem, 4.2vw, 1.14rem);
+        line-height: 1.55;
+        font-weight: 500;
+        color: #453a30;
+        text-wrap: balance;
+      }
+
+      .whats-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        width: 100%;
+        min-height: 62px;
+        padding: 16px 20px;
+        border-radius: 16px;
+        background: linear-gradient(180deg, #25a866 0%, var(--green) 55%, #1c8f52 100%);
+        color: #ffffff;
+        font-size: clamp(1rem, 4.4vw, 1.14rem);
+        font-weight: 800;
+        letter-spacing: 0.045em;
+        text-decoration: none;
+        box-shadow: 0 16px 30px -14px rgba(23, 122, 69, 0.65);
+        transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+        -webkit-tap-highlight-color: transparent;
+        cursor: pointer;
+        touch-action: manipulation;
+      }
+
+      .whats-btn svg {
+        width: 24px;
+        height: 24px;
+        flex: 0 0 auto;
+      }
+
+      .whats-btn:hover {
+        background: linear-gradient(180deg, #22a05f 0%, var(--green-dark) 100%);
+        box-shadow: 0 18px 34px -14px rgba(23, 122, 69, 0.7);
+      }
+
+      .whats-btn:active { transform: scale(0.985); }
+
+      .whats-btn:focus-visible {
+        outline: 3px solid rgba(31, 157, 92, 0.45);
+        outline-offset: 3px;
+      }
+
+      .footer {
+        margin: clamp(22px, 5.5vw, 28px) 0 0;
+        font-size: 0.92rem;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+        color: var(--brown-soft);
+      }
+
+      @media (max-width: 560px) {
+        .card { padding: 26px 20px 22px; border-radius: 26px; }
+        .rule { margin: 18px 0; }
+        .check { width: 50px; height: 50px; margin-bottom: 14px; }
+        h1 { font-size: 1.58rem; }
+        .lead { margin-top: 12px; font-size: 1.02rem; line-height: 1.5; }
+        .next h2 { margin-bottom: 12px; font-size: 1.26rem; }
+        .next p { margin-bottom: 12px; font-size: 1.02rem; line-height: 1.52; }
+        .cta-box { margin-top: 20px; padding: 22px 16px 18px; }
+        .cta-box h2 { font-size: 1.38rem; }
+        .cta-box p { margin: 10px auto 16px; font-size: 1rem; }
+        .whats-btn { min-height: 58px; font-size: 0.98rem; letter-spacing: 0.03em; gap: 10px; padding: 14px; white-space: nowrap; }
+        .footer { margin-top: 18px; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .card, .check { animation: none; }
+        .whats-btn { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <p class="brand">FOLHARINI DELUXE</p>
+      <p class="brand-sub">SOBRANCELHAS</p>
+
+      <hr class="rule" />
+
+      <div class="check" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="28.5" stroke="#177a45" stroke-width="4" />
+          <path d="M20.5 33.5 28.5 41.5 44 24.5" stroke="#177a45" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+
+      <h1>Sua compra foi confirmada!</h1>
+      <p class="lead">Você deu o primeiro passo para recuperar a beleza natural das suas sobrancelhas.</p>
+
+      <hr class="rule" />
+
+      <section class="next">
+        <h2>E agora, o que acontece?</h2>
+        <p>Nossa equipe entrará em contato em até 48 horas para organizar seu agendamento.</p>
+        <p>A data do atendimento será disponibilizada respeitando o prazo de 7 dias da compra.</p>
+      </section>
+
+      <section class="cta-box">
+        <h2>Vamos organizar seu atendimento?</h2>
+        <p>Clique abaixo para falar com nossa equipe pelo WhatsApp.</p>
+        <a class="whats-btn" id="whatsBtn" href="https://wa.me/message/XSSZ7DGNBBQMP1" target="_top" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path
+              d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5Z"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M8.8 8.6c.2-.5.5-.5.8-.5h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .5-.2.7l-.6.7c.7 1.2 1.6 2.1 2.9 2.8l.7-.6c.2-.2.5-.3.7-.2l1.9.8c.5.2.5.4.5.6v.6c0 .3 0 .6-.5.8-2.9 1.2-7.6-2-8.8-4.9-.3-.8-.3-1.6.6-3.2Z"
+              fill="currentColor"
+            />
+          </svg>
+          FALAR COM A FOLHARINI
+        </a>
+      </section>
+
+      <p class="footer">Folharini Deluxe Sobrancelhas · Torres/RS</p>
+    </main>
+
+    <script>
+      /* O WhatsApp recusa carregar dentro de quadros (X-Frame-Options: DENY),
+         então o botão precisa sair do quadro da página e navegar na janela
+         principal. O href e o target="_top" cobrem o clique nativo; este
+         handler reforça a navegação no topo em navegadores internos de
+         aplicativos (como o do WhatsApp no iPhone), onde o clique comum
+         dentro do quadro é simplesmente ignorado. */
+      (function () {
+        var btn = document.getElementById("whatsBtn");
+        if (!btn) return;
+        btn.addEventListener("click", function (event) {
+          var url = btn.getAttribute("href");
+          if (!url) return;
+          event.preventDefault();
+          try {
+            window.top.location.href = url;
+          } catch (err) {
+            window.location.href = url;
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
